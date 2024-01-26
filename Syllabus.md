@@ -16,7 +16,7 @@ Modality: Hybrid synchronous
 Location: Voorhees 103B and Zoom (find meeting link on Slack)      
 Professor: Allison Berkoy  
 Course site: https://github.com/entertainmenttechnology/Berkoy-MTEC3501-Spring2024/wiki                
-Slack: (add)       
+Slack: https://mtec-3501-sp24.slack.com          
 Email: allison.berkoy48@citytech.cuny.edu  
 Office hours: Wednesdays 4-6 PM, and by appointment       
 _[Sign up for office hours time slots through Calendly](https://calendly.com/aberkoy)_      
