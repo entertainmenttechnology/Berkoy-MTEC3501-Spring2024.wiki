@@ -39,7 +39,7 @@ For the successful completion of this course, a student should be able to:
 ## COURSE MATERIALS           
 * External storage device, or cloud-based storage, for backing up your work    
 * A sketchbook, or paper to sketch with (does not need to be exclusive to this class)    
-* For online portion of class, you will need a Mac or PC computer with internet access, webcam, and microphone (either your own, or from a lab on campus)     
+* For online portion of class, you will need a computer with internet access, webcam, and microphone (either your own, or from a lab on campus). While you may join from a phone as a secondary device (using it as a flexible webcam), it is not possible to fully participate in our class solely from a phone.               
 * Free software and accounts: Zoom, Slack, Google Drive      
 * Headphones or earbuds (required for lab computers)              
       
