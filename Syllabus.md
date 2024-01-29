@@ -126,7 +126,7 @@ _The topics and schedule are subject to change as needed. Assignment details and
 * Getting organized   
 * Design improvisation exercises
 
-**WEEK 2: M 2/5 (IN PERSON)**   
+**WEEK 2: M 2/5 (ZOOM)**   
 * Brainstorming, brainstorming, brainstorming   
 * Strategies for getting unstuck     
   
