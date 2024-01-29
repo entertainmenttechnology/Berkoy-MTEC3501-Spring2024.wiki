@@ -164,10 +164,10 @@ _The topics and schedule are subject to change as needed. Assignment details and
 **WEEK 10: M 4/1 (IN PERSON)**      
 * Special Topic TBD
    
-**WEEK 11: W 11/8 (IN PERSON)**   
+**WEEK 11: W 4/8 (IN PERSON)**   
 * Prototype and playtesting workshop   
     
-**WEEK 12: W 11/15 (IN PERSON)**      
+**WEEK 12: W 4/15 (IN PERSON)**      
 * Prototype and playtesting workshop 
         
 **(NO CLASS M 4/22 or M 4/29)**  
