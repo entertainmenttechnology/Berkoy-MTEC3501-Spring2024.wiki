@@ -155,7 +155,7 @@ _The topics and schedule are subject to change as needed. Assignment details and
 **WEEK 8: M 3/18 (IN PERSON)**   
 * Panel 1 - Group B - Project Proposal Presentations
         
-**WEEK 9: M 3/25 (IN PERSON)**   
+**WEEK 9: M 3/25 (ZOOM)**   
 * Developing a proof of concept / testable prototype 
   
 **WEEK 10: M 4/1 (IN PERSON)**      
