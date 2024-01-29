@@ -1,6 +1,3 @@
-[**DRAFT**]
-
-
 ## ENT 3501: CULMINATION PROJECT DEVELOPMENT       
 Emerging Media Technology (MTEC)   
 Department of Entertainment Technology   
