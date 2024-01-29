@@ -142,7 +142,7 @@ _The topics and schedule are subject to change as needed. Assignment details and
 * Feedback Forum - 3 Ideas    
 * Show and Tell Presentations - Group B
  
-**WEEK 5: W 2/28 (ZOOM)**     
+**WEEK 5: _WEDNESDAY_ 2/28 (ZOOM)**     
 (Note the day change!)   
 * Idea Incubator - Proposal Draft Development
 
