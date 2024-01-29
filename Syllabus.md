@@ -158,7 +158,7 @@ _The topics and schedule are subject to change as needed. Assignment details and
 **WEEK 9: M 3/25 (ZOOM)**   
 * Developing a proof of concept / testable prototype 
   
-**WEEK 10: M 4/1 (IN PERSON)**      
+**WEEK 10: M 4/1 (ZOOM)**      
 * Special Topic TBD
    
 **WEEK 11: W 4/8 (IN PERSON)**   
