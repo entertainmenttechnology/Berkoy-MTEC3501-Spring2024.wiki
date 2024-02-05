@@ -11,4 +11,5 @@ For office hours with your prof, schedule via [Calendly](https://calendly.com/ab
 _Find details on Slack for accessing our Zoom meetings._     
   
 ## Assignments:    
-[Session 1 (1.29)](https://github.com/entertainmenttechnology/Berkoy-MTEC3501-Spring2024/wiki/Session-1-(1.29)) 
+[Session 1 (1.29)](https://github.com/entertainmenttechnology/Berkoy-MTEC3501-Spring2024/wiki/Session-1-(1.29))   
+[Session 2 (2.5)](https://github.com/entertainmenttechnology/Berkoy-MTEC3501-Spring2024/wiki/Session-2-(2.5))
