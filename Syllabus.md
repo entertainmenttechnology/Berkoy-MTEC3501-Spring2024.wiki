@@ -136,11 +136,11 @@ _The topics and schedule are subject to change as needed. Assignment details and
 (Note the day change!) 
 * Implementing an iterative design process
 * Precedent research   
-* Show and Tell Presentations - Group A   
+* Show and Tell Presentations - Group A: Samuel, Arturo, Cordell, Stephany, Kevin P    
 
 **WEEK 4: M 2/26 (IN PERSON)**   
 * Feedback Forum - 3 Ideas    
-* Show and Tell Presentations - Group B
+* Show and Tell Presentations - Group B: Kevin R, Sam, Steven, Rodrigo  
  
 **WEEK 5: _WEDNESDAY_ 2/28 (ZOOM)**     
 (Note the day change!)   
