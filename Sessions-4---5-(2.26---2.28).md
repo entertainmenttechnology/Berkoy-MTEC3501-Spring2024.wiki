@@ -16,8 +16,9 @@ _Note that we will meet twice this week: IN PERSON on Monday 2/26 and on ZOOM on
 ### **Complete a draft proposal for your selected idea**
 * **Complete a full proposal** using the **[proposal template](https://github.com/entertainmenttechnology/Berkoy-MTEC3501-Spring2024/wiki/Proposal-Template)**.   
 * **Allocate enough time for completing the proposal**: it should take several hours to complete.  
-* **Keep in mind this motto: ["finished not perfect"](https://youtu.be/lRtV-ugIT0k?si=w7rZNNYpGjXd0_dg).** It is understood that the proposal is a draft and will change throughout the semester. Try to not get too stuck on perfect plans or perfect answers for now. The way to complete this assignment "perfectly" is simply to thoughtfully complete it in full, to the best of your ability right now. This will allow us to thoroughly workshop your idea next week, giving you time to think more and iterate on the proposal, while preparing for more feedback from the faculty panel in the following week.
-* **Submit the completed proposal as a PDF to me via Slack**. Name the file "Session4_[yourName]_Proposal". (For example, "Session4_AllisonB_Proposal")   
+* **Keep in mind this motto: ["finished not perfect"](https://youtu.be/lRtV-ugIT0k?si=w7rZNNYpGjXd0_dg).** It is understood that the proposal is a draft and will change throughout the semester. Try to not get too stuck on perfect plans or perfect answers for now. The way to complete this assignment "perfectly" is simply to thoughtfully complete it in full, to the best of your ability right now. This will allow us to thoroughly workshop your idea next week, giving you time to think more and iterate on the proposal, while preparing for more feedback from the faculty panel in the following week.   
+* **Consider using the [pomodoro technique](https://www.youtube.com/watch?v=1l4w7uHdNaQ)** while you work on your draft.   
+* **Submit the completed proposal as a Google doc in our shared Google Drive folder** (check Slack for folder link and more info). Name the file "Session4_[yourName]_Proposal". (For example, "Session4_AllisonB_Proposal")   
   
 
 
