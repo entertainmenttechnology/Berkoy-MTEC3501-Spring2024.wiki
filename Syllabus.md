@@ -1,4 +1,4 @@
-## ENT 3501: CULMINATION PROJECT DEVELOPMENT       
+## MTEC 3501: CULMINATION PROJECT DEVELOPMENT       
 Emerging Media Technology (MTEC)   
 Department of Entertainment Technology   
 New York City College of Technology  
@@ -6,7 +6,7 @@ Spring 2024
      
   
 ## COURSE INFORMATION       
-ENT 3501 Culmination Project Development    
+MTEC 3501 Culmination Project Development    
 Section: HD50    
 When: Mondays 2:30 - 5:00 PM      
 Modality: Hybrid synchronous  
